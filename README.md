@@ -74,4 +74,4 @@ Data Science Student | Mathematics Minor
 Harding University
 
 - [LinkedIn](https://www.linkedin.com/in/julio-torres-5821b430a)
-- [GitHub](https://github.com/hackerman2410)
+- [GitHub](https://github.com/juliotorres-dev)
