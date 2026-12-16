@@ -484,7 +484,7 @@ results = results[order(results$year), ]
 # World Cups without a host advantage in at least one indicator
 subset(results,
        goal_diff_advantage < 0 |
-         points_advantage < 0 |S
+         points_advantage < 0 |
          top4_advantage <= 0,
        select = c(year, host_country,
                   goal_diff_advantage,
